@@ -1,0 +1,14 @@
+C:\Users\Jennipher\C#_OOP\OOP_Activity\OOP_Activity\bin\Debug\net8.0\OOP_Activity.exe
+C:\Users\Jennipher\C#_OOP\OOP_Activity\OOP_Activity\bin\Debug\net8.0\OOP_Activity.deps.json
+C:\Users\Jennipher\C#_OOP\OOP_Activity\OOP_Activity\bin\Debug\net8.0\OOP_Activity.runtimeconfig.json
+C:\Users\Jennipher\C#_OOP\OOP_Activity\OOP_Activity\bin\Debug\net8.0\OOP_Activity.dll
+C:\Users\Jennipher\C#_OOP\OOP_Activity\OOP_Activity\bin\Debug\net8.0\OOP_Activity.pdb
+C:\Users\Jennipher\C#_OOP\OOP_Activity\OOP_Activity\obj\Debug\net8.0\OOP_Activity.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jennipher\C#_OOP\OOP_Activity\OOP_Activity\obj\Debug\net8.0\OOP_Activity.AssemblyInfoInputs.cache
+C:\Users\Jennipher\C#_OOP\OOP_Activity\OOP_Activity\obj\Debug\net8.0\OOP_Activity.AssemblyInfo.cs
+C:\Users\Jennipher\C#_OOP\OOP_Activity\OOP_Activity\obj\Debug\net8.0\OOP_Activity.csproj.CoreCompileInputs.cache
+C:\Users\Jennipher\C#_OOP\OOP_Activity\OOP_Activity\obj\Debug\net8.0\OOP_Activity.dll
+C:\Users\Jennipher\C#_OOP\OOP_Activity\OOP_Activity\obj\Debug\net8.0\refint\OOP_Activity.dll
+C:\Users\Jennipher\C#_OOP\OOP_Activity\OOP_Activity\obj\Debug\net8.0\OOP_Activity.pdb
+C:\Users\Jennipher\C#_OOP\OOP_Activity\OOP_Activity\obj\Debug\net8.0\OOP_Activity.genruntimeconfig.cache
+C:\Users\Jennipher\C#_OOP\OOP_Activity\OOP_Activity\obj\Debug\net8.0\ref\OOP_Activity.dll
